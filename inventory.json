@@ -1,116 +1,14 @@
 {
   "dealership": "Castlegar Toyota",
-  "generated_at": "2026-12-09T19:49:59",
-  "vehicle_count": 74,
+  "generated_at": "2026-12-10T12:51:06",
+  "vehicle_count": 76,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Used2010 Toyota RAV4 Limited AWDfor sale in Castlegar, BC",
-      "vin": "2T3DF4DV9AW044993",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/09b6e3b298f2.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2016 Nissan Juke SV AWDfor sale in Castlegar, BC",
-      "vin": "JN8AF5MV2GT651679",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/e2451667f5f3.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2018 Volkswagen Golf Alltrack AWDfor sale in Castlegar, BC",
-      "vin": "3VWH17AU3JM763295",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/1563758cb7bd.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2019 Subaru Forester 2.5i Touring AWDfor sale in Castlegar, BC",
-      "vin": "JF2SKEGC0KH437258",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/2755cd521571.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2020 Toyota Corolla Hatchback SE CVTfor sale in Castlegar, BC",
-      "vin": "JTNK4RBE5L3101303",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/5e21cc019a42.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2020 Toyota Prius Primefor sale in Castlegar, BC",
-      "vin": "JTDKARFP6L3154312",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/1b5f7e610413.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2021 Ram 1500 Classic Warlock 4X4for sale in Castlegar, BC",
-      "vin": "1C6RR7LT7MS504560",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/aa55ee9e9e01.html",
-      "condition": "used"
-    },
-    {
-      "name": "Certified Pre-Owned2022 Toyota Tacomafor sale in Castlegar, BC serving Trail",
-      "vin": "3TYCZ5AN3NT077268",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/feb34822b6e8.html",
-      "condition": "used"
-    },
-    {
-      "name": "Certified Pre-Owned2022 Toyota Tacomafor sale in Castlegar, BC",
-      "vin": "3TYCZ5AN9NT098335",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/b8c6614600da.html",
-      "condition": "used"
-    },
-    {
-      "name": "Certified Pre-Owned2023 Toyota 4Runner SR5 4X4for sale in Castlegar, BC",
-      "vin": "JTENU5JR3P6093894",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/9e75bb88acca.html",
-      "condition": "used"
-    },
-    {
-      "name": "Certified Pre-Owned2023 Toyota Sienna Limited Hybrid AWDfor sale in Castlegar, BC",
-      "vin": "5TDGSKFC8PS097039",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/6b0dd3f84369.html",
-      "condition": "used"
-    },
-    {
-      "name": "Certified Pre-Owned2023 Toyota Tacomafor sale in Castlegar, BC",
-      "vin": "3TYCZ5AN3PT179186",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/e0a57b93c8a6.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2023 Toyota Tundrafor sale in Castlegar, BC",
-      "vin": "5TFJC5EC3PX002144",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/eafde8561c37.html",
-      "condition": "used"
-    },
-    {
-      "name": "Certified Pre-Owned2024 Toyota 4Runner Limited 4x4for sale in Castlegar, BC",
-      "vin": "JTEKU5JR3R6221895",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/ba34c27472ce.html",
-      "condition": "used"
-    },
-    {
       "name": "Certified Pre-Owned2024 Toyota Tacoma TRD Sport+ 4X4for sale in Castlegar, BC",
       "vin": "3TYLB5JN0RT039989",
       "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/1487c8a2269a.html",
-      "condition": "used"
-    },
-    {
-      "name": "Certified Pre-Owned2024 Toyota Tacoma TRD Sport+ 4X4for sale in Castlegar, BC serving Nelson",
-      "vin": "3TYLB5JN8RT042042",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/0f89343d6aa0.html",
-      "condition": "used"
-    },
-    {
-      "name": "Certified Pre-Owned2024 Toyota Tundrafor sale in Castlegar, BC serving Grand Forks",
-      "vin": "5TFLA5DA9RX184921",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/de4b836ac813.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2024 Toyota Tundra Limited Nightshade 4x4for sale in Castlegar, BC serving Grand Forks",
-      "vin": "5TFWA5DB3RX147059",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/fe9003cb5574.html",
       "condition": "used"
     },
     {
@@ -316,6 +214,215 @@
       "vin": "3TYLC5LN0TT000000",
       "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/30fdbed6e069.html",
       "condition": "new"
+    },
+    {
+      "name": "2010 Toyota RAV4 Limited AWD",
+      "vin": "2T3DF4DV9AW044993",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/09b6e3b298f2.html",
+      "year": 2010,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 15995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016 Nissan Juke SV AWD",
+      "vin": "JN8AF5MV2GT651679",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/e2451667f5f3.html",
+      "year": 2016,
+      "make": "Nissan",
+      "model": "Juke",
+      "condition": "used",
+      "price": 14995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Volkswagen Golf Alltrack AWD",
+      "vin": "3VWH17AU3JM763295",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/1563758cb7bd.html",
+      "year": 2018,
+      "make": "Volkswagen",
+      "model": "Golf",
+      "condition": "used",
+      "price": 21995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Subaru Forester 2.5i Touring AWD",
+      "vin": "JF2SKEGC0KH437258",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/2755cd521571.html",
+      "year": 2019,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
+      "price": 21995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Subaru Forester Premier AWD",
+      "vin": "JF2SKEXC2LH469565",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/81d3504caaec.html",
+      "year": 2020,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
+      "price": 23995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Toyota Corolla LE Upgrade Pkg",
+      "vin": "5YFBPRBE0LP135099",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/a7c145d53a62.html",
+      "year": 2020,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used",
+      "price": 18995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Toyota Prius Prime Plug-In Hybrid Upgrade Package",
+      "vin": "JTDKARFP6L3154312",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/1b5f7e610413.html",
+      "year": 2020,
+      "make": "Toyota",
+      "model": "Prius Prime Plug-In Hybrid",
+      "condition": "used",
+      "price": 18995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Toyota RAV4 XLE Premium AWD",
+      "vin": "2T3R1RFV2LC130665",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/4ff3062ffc06.html",
+      "year": 2020,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 27995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Ram 1500 Classic Warlock 4X4",
+      "vin": "1C6RR7LT7MS504560",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/aa55ee9e9e01.html",
+      "year": 2021,
+      "make": "Ram",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 27995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Toyota Tacoma TRD Off Road 4X4",
+      "vin": "3TYCZ5AN3NT077268",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/feb34822b6e8.html",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 43995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota 4Runner SR5 4X4",
+      "vin": "JTENU5JR3P6093894",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/9e75bb88acca.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "4Runner",
+      "condition": "used",
+      "price": 48995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota Sienna Limited Hybrid AWD",
+      "vin": "5TDGSKFC8PS097039",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/6b0dd3f84369.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "used",
+      "price": 55900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota Tacoma TRD Off Road 4X4",
+      "vin": "3TYCZ5AN3PT179186",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/e0a57b93c8a6.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 45995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota Tundra Limited Hybrid 4X4 Long Box",
+      "vin": "5TFJC5EC3PX002144",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/eafde8561c37.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Tundra",
+      "condition": "used",
+      "price": 52995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota 4Runner Limited 4x4",
+      "vin": "JTEKU5JR3R6221895",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/ba34c27472ce.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "4Runner",
+      "condition": "used",
+      "price": 55995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Corolla Cross LE AWD Premium Package",
+      "vin": "7MUBAABG7RV103518",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/a8459ba12175.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "used",
+      "price": 32995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Tacoma TRD Sport+ 4X4",
+      "vin": "3TYLB5JN8RT042042",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/0f89343d6aa0.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 49995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Tundra TRD Off Road 4x4",
+      "vin": "5TFLA5DA9RX184921",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/de4b836ac813.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Tundra",
+      "condition": "used",
+      "price": 49995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Tundra Limited Nightshade 4x4",
+      "vin": "5TFWA5DB3RX147059",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/used/fe9003cb5574.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Tundra",
+      "condition": "used",
+      "price": 56995.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2025 Toyota Sienna Limited AWD",
