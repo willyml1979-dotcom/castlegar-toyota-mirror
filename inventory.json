@@ -1,7 +1,7 @@
 {
   "dealership": "Castlegar Toyota",
-  "generated_at": "2026-11-18T19:45:25",
-  "vehicle_count": 67,
+  "generated_at": "2026-12-09T19:49:59",
+  "vehicle_count": 74,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -114,12 +114,6 @@
       "condition": "used"
     },
     {
-      "name": "New2025 Toyota Sienna Limited AWDfor sale in Castlegar, BC",
-      "vin": "5TDGSKFC3TS292332",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/688e45bd5423.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026 Toyota 4Runnerfor sale in Castlegar, BC",
       "vin": "JTEVA5BR1T5174738",
       "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/1aea8d4695c3.html",
@@ -135,24 +129,6 @@
       "name": "New2026 Toyota Grand Highlander Hybrid Limited AWDfor sale in Castlegar, BC serving Nelson",
       "vin": "5TDACAB50TS000000",
       "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/892132846137.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026 Toyota Grand Highlander Hybrid Limited AWDfor sale in Castlegar, BC serving Nelson",
-      "vin": "5TDACAB50TS000000",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/81b6f1232ffc.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026 Toyota Highlander Hybrid Platinum AWDfor sale in Castlegar, BC serving Grand Forks",
-      "vin": "5TDEBRCH0TS000000",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/7b9fca419537.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026 Toyota Highlander Hybrid Platinum AWDfor sale in Castlegar, BC serving Grand Forks",
-      "vin": "5TDEBRCH0TS000000",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/b6ab4425ab88.html",
       "condition": "new"
     },
     {
@@ -180,18 +156,6 @@
       "condition": "new"
     },
     {
-      "name": "New2026 Toyota RAV4 LE AWDfor sale in Castlegar, BC serving Nelson",
-      "vin": "2T36CRAVXTC052964",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/cb4533a74160.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026 Toyota RAV4 LE AWDfor sale in Castlegar, BC serving Nelson",
-      "vin": "2T36CRAV0TC000000",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/05cf046b5ad9.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026 Toyota RAV4 RAV4 XLE AWDfor sale in Castlegar, BC serving Nelson",
       "vin": "2T36CRAV8TC052168",
       "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/ff663324ee6f.html",
@@ -216,12 +180,6 @@
       "condition": "new"
     },
     {
-      "name": "New2026 Toyota Sienna XSE AWD Technologyfor sale in Castlegar, BC serving Creston",
-      "vin": "5TDGSKFC0TS000000",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/6023740d7742.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026 Toyota Sienna XSE AWD Technologyfor sale in Castlegar, BC",
       "vin": "5TDGSKFC4TS287706",
       "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/93cab1f0c17f.html",
@@ -237,12 +195,6 @@
       "name": "New2026 Toyota Siennafor sale in Castlegar, BC serving Creston",
       "vin": "5TDGSKFC0TS296693",
       "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/1a2265fc7d45.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026 Toyota Tacoma TRD Sport 4x4for sale in Castlegar, BC",
-      "vin": "3TYLB5JN1TT152051",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/dbfdb5f2e4e6.html",
       "condition": "new"
     },
     {
@@ -294,12 +246,6 @@
       "condition": "new"
     },
     {
-      "name": "New2026 Toyota Tundrafor sale in Castlegar, BC",
-      "vin": "5TFLA5DB7TX457113",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/d3b2b06ef590.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026 Toyota bZ Woodland AWDfor sale in Castlegar, BC",
       "vin": "JTMBGAHB5TY611096",
       "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/79df6988af5a.html",
@@ -315,18 +261,6 @@
       "name": "New2027 Toyota Camry Nightshade AWDfor sale in Castlegar, BC serving Nelson",
       "vin": "4T1DBADK0TU000000",
       "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/37aefc9121d5.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027 Toyota Camry XLE AWDfor sale in Castlegar, BC serving Creston",
-      "vin": "4T1DBADK0TU000000",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/3102845e31a9.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027 Toyota Corolla Hatchback SE Upgrade CVTfor sale in Castlegar, BC serving Nelson",
-      "vin": "JTNK4MBE0V3000000",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/8ba85146a370.html",
       "condition": "new"
     },
     {
@@ -372,18 +306,6 @@
       "condition": "new"
     },
     {
-      "name": "New2027 Toyota Tacomafor sale in Castlegar, BC",
-      "vin": "3TYLB5JN0TT000000",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/c30eaca7583c.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027 Toyota Tacomafor sale in Castlegar, BC serving Nelson",
-      "vin": "3TYLB5JN0TT000000",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/6ca15ba76738.html",
-      "condition": "new"
-    },
-    {
       "name": "New2027 Toyota Tacoma SR5+ 4x4for sale in Castlegar, BC serving Trail",
       "vin": "3TYLB5JN0TT000000",
       "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/7a9544241ac2.html",
@@ -396,16 +318,241 @@
       "condition": "new"
     },
     {
-      "name": "New2027 Toyota Tundra Limited 4x4for sale in Castlegar, BC serving Grand Forks",
-      "vin": "5TFWA5DB0TX000000",
-      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/f44238cf0d9e.html",
+      "name": "2025 Toyota Sienna Limited AWD",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/688e45bd5423.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 69685.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Grand Highlander Hybrid Limited AWD",
+      "vin": "5TDACAB53TS135761",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/81b6f1232ffc.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Grand Highlander Hybrid",
+      "condition": "new",
+      "price": 65150.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Grand Highlander Limited AWD",
+      "vin": "5TDAAAB50TS000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/4b56ea51c39f.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Grand Highlander",
+      "condition": "new",
+      "price": 62170.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Highlander Hybrid Platinum AWD",
+      "vin": "5TDEBRCH0TS737285",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/7b9fca419537.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Highlander Hybrid",
+      "condition": "new",
+      "price": 64366.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Highlander Hybrid Platinum AWD",
+      "vin": "5TDEBRCH9TS739245",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/b6ab4425ab88.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Highlander Hybrid",
+      "condition": "new",
+      "price": 64016.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Sienna XSE AWD Technology",
+      "vin": "5TDGSKFCXTS305254",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/6023740d7742.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 64411.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Tacoma TRD Sport 4x4",
+      "vin": "3TYLB5JN1TT152051",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/dbfdb5f2e4e6.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 53905.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota 4Runner Hybrid TRD Off Road 4x4 Premium",
+      "vin": "JTEVB5BR2V5000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/a3b96a4daec6.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "4Runner Hybrid",
+      "condition": "new",
+      "price": 72154.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR XSE AWD",
+      "vin": "JTMAAAAD0VJ000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/40917409910a.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 51875.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR XSE AWD",
+      "vin": "JTMAAAAD0VJ000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/07bda3898323.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 51875.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Camry XLE AWD",
+      "vin": "4T1DBADK0TU000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/3102845e31a9.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Camry",
+      "condition": "new",
+      "price": 48005.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla Cross LE AWD",
+      "vin": "7MUCAABG0VV000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/57e7d49e8d7b.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "new",
+      "price": 34780.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla Cross LE AWD Premium",
+      "vin": "7MUBAABG0VV000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/0e1a4f019fc3.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "new",
+      "price": 37005.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla Hatchback SE Upgrade CVT",
+      "vin": "JTNK4MBE1V3279747",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/8ba85146a370.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 31408.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla LE CVT",
+      "vin": "5YFB4MDE0VP000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/c115eeb58084.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 28460.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Corolla LE CVT",
+      "vin": "5YFB4MDE0VP000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/248e9be0c8db.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 28460.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tacoma TRD Sport Premium 4x4",
+      "vin": "3TYLB5JN0TT000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/c30eaca7583c.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tacoma",
       "condition": "new"
     },
     {
-      "name": "New2027 Toyota Tundrafor sale in Castlegar, BC",
+      "name": "2027 Toyota Tacoma TRD Off Road 4x4",
+      "vin": "3TYLB5JN0TT000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/6ca15ba76738.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Toyota Tundra Limited 4x4",
+      "vin": "5TFWA5DB0TX000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/f44238cf0d9e.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tundra",
+      "condition": "new",
+      "price": 78355.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Tundra Limited TRD Off Road 4x4 Hybrid",
       "vin": "5TFWC5DB0TX000000",
       "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/f9f5e636d951.html",
-      "condition": "new"
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Tundra",
+      "condition": "new",
+      "price": 85030.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VA000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/69f791c5fad7.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 55685.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota bZ XLE AWD",
+      "vin": "JTMADAFB0VA000000",
+      "url": "https://willyml1979-dotcom.github.io/castlegar-toyota-mirror/new/89514bf02b0d.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 55335.0,
+      "price_currency": "CAD"
     }
   ]
 }
